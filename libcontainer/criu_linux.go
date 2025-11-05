@@ -674,6 +674,7 @@ func (c *Container) Restore(process *Process, criuOpts *CriuOpts) error {
 			ShellJob:          proto.Bool(criuOpts.ShellJob),
 			ExtUnixSk:         proto.Bool(criuOpts.ExternalUnixConnections),
 			TcpEstablished:    proto.Bool(criuOpts.TcpEstablished),
+			TcpClose:          proto.Bool(criuOpts.TcpClose),
 			FileLocks:         proto.Bool(criuOpts.FileLocks),
 			EmptyNs:           proto.Uint32(criuOpts.EmptyNs),
 			OrphanPtsMaster:   proto.Bool(true),

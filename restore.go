@@ -38,6 +38,10 @@ using the runc checkpoint command.`,
 			Usage: "allow open tcp connections",
 		},
 		cli.BoolFlag{
+			Name:  "tcp-close",
+			Usage: "allow restoring multiple copies with closed tcp connections",
+		},
+		cli.BoolFlag{
 			Name:  "ext-unix-sk",
 			Usage: "allow external unix sockets",
 		},
